@@ -90,5 +90,7 @@ OpenCV 提供图像处理功能
 
 主要贡献者：ante
 
+现已将实机视频上传至哔哩哔哩：https://www.bilibili.com/video/BV1rHbY6MEVZ?t=2.9
+
 许可证
 本项目仅供学习和研究使用。
